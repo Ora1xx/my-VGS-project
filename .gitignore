@@ -13,3 +13,13 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Visual Studio / .NET
+bin/
+obj/
+.vs/
+
+
+# OS files
+Thumbs.db
+.DS_Store
