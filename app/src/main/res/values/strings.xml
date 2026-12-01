@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">VGS</string>
+    <string name="angle_zero">Angle: 0.0°</string>
+    <string name="start_engine">Start Engine (Stream)</string>
+    <string name="stop_stream">Stop Stream</string>
+    <string name="brake">BRAKE</string>
+    <string name="gas">GAS</string>
+    <string name="shift_up">SHIFT +</string>
+    <string name="shift_down">SHIFT -</string>
 </resources>
